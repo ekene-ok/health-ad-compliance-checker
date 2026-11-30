@@ -37,7 +37,7 @@ def css(ink: str, muted: str, rule: str) -> str:
 
 def masthead() -> str:
     return (f"<div class='mast'><a href='{GITHUB}'>Ekene Okafor</a>"
-            f"<span>Revenue growth and strategy projects</span></div>")
+            f"<span>Revenue Growth & Strategy Projects</span></div>")
 
 
 def footer(slug: str, repo_link_text: str, note: str = "") -> str:
