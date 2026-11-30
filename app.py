@@ -5,6 +5,8 @@ Run locally:  streamlit run app.py
 import html
 import streamlit as st
 
+import site_shell
+
 from adcheck import check, verdict
 from adcheck import reviewer
 
@@ -21,13 +23,21 @@ EXAMPLES = {
     "Compliant example": dict(primary="A free call with our fertility nurse to talk through options, costs and timelines. No obligation.",
                               headline="Book a free nurse call", image_text="Talk to a nurse first", form="When are you hoping to start?"),
 }
+# Hand-written rewrites of the two problem examples, shown beside the original. Both pass the rules.
+REWRITES = {
+    "Fertility clinic": dict(primary="A free call with our fertility nurse to talk through your options, costs and timelines. No pressure, no obligation.",
+                             headline="Book a free nurse call", image_text="", form="When are you hoping to start?"),
+    "Skin clinic": dict(primary="Book a consultation with a registered nurse to talk through treatments that suit your goals. Prices for every treatment are on our website.",
+                        headline="Skin consultations in Toronto", image_text="Talk to a nurse first", form=""),
+}
+MARK = {"reject": "#b3261e", "revise": "#b07a12"}
 
 st.markdown(f"""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap');
 html, body, .stApp, .stMarkdown p, h1, h2, h3, label, button p, input, textarea {{ font-family: {FONTS}; }}
 header[data-testid="stHeader"], [data-testid="stToolbar"], footer {{ display: none; }}
-.block-container {{ padding-top: 2.5rem; max-width: 780px; }}
+.block-container {{ padding-top: 2.5rem; max-width: 900px; }}
 h1 {{ font-weight: 700; letter-spacing: -0.02em; font-size: 2.35rem; line-height: 1.1; color: {INK}; }}
 p, li {{ color: {INK}; font-size: 1.02rem; line-height: 1.55; }}
 .sub {{ color: {MUTED}; font-size: 1.1rem; margin-top: -0.6rem; max-width: 62ch; }}
@@ -38,9 +48,33 @@ p, li {{ color: {INK}; font-size: 1.02rem; line-height: 1.55; }}
 .finding .tag {{ font-size: 0.85rem; font-weight: 600; }}
 .finding .q {{ background: #f3f0f8; padding: 0 0.3rem; border-radius: 3px; }}
 .finding .fix {{ color: {MUTED}; margin-top: 0.3rem; }}
+.visually-hidden {{ position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }}
 .note {{ color: {MUTED}; font-size: 0.9rem; }}
-.foot {{ border-top: 1px solid {RULE}; margin-top: 3rem; padding-top: 1rem; color: {MUTED}; font-size: 0.92rem; }}
-.foot a, .finding a {{ color: {INK}; }}
+.finding a {{ color: {INK}; }}
+.post {{ max-width: 380px; border: 1px solid {RULE}; border-radius: 14px; background: #fff; overflow: hidden;
+         box-shadow: 0 1px 2px rgba(33, 29, 43, 0.06), 0 8px 24px rgba(33, 29, 43, 0.07); }}
+.post-head {{ display: flex; gap: 0.6rem; align-items: center; padding: 0.75rem 0.9rem 0.5rem; }}
+.avatar {{ width: 2.1rem; height: 2.1rem; border-radius: 50%; background: {HL}; color: #fff; font-weight: 700;
+           display: flex; align-items: center; justify-content: center; }}
+.post-head .name {{ font-weight: 600; font-size: 0.95rem; color: {INK}; line-height: 1.2; }}
+.post-head .spons {{ font-size: 0.8rem; color: {MUTED}; }}
+.post-text {{ padding: 0.2rem 0.9rem 0.8rem; font-size: 0.97rem; line-height: 1.5; color: {INK}; }}
+.post-img {{ aspect-ratio: 1 / 1; background: #ece7f5; display: flex; align-items: center; justify-content: center;
+             padding: 1.5rem; text-align: center; font-size: 1.7rem; font-weight: 700; line-height: 1.15; color: #3b2a63; }}
+.post-img.empty {{ aspect-ratio: 1.91 / 1; font-size: 0.95rem; font-weight: 500; color: {MUTED}; }}
+.post-cta {{ display: flex; justify-content: space-between; align-items: center; gap: 0.8rem; padding: 0.75rem 0.9rem;
+             background: #f6f5f8; }}
+.post-cta .h {{ font-weight: 600; font-size: 0.97rem; color: {INK}; line-height: 1.3; }}
+.post-cta .btn {{ flex: none; background: #e4e2e8; color: {INK}; font-weight: 600; font-size: 0.88rem;
+                  padding: 0.4rem 0.8rem; border-radius: 6px; }}
+.post-form {{ max-width: 380px; margin-top: 0.8rem; font-size: 0.93rem; color: {MUTED}; }}
+.post-form b {{ color: {INK}; font-weight: 600; }}
+mark.flag {{ background: transparent; color: inherit; text-decoration: underline wavy; text-decoration-thickness: 1.5px;
+             text-underline-offset: 3px; }}
+.key {{ max-width: 380px; margin-top: 0.7rem; font-size: 0.88rem; color: {MUTED}; }}
+.key span {{ text-decoration: underline wavy; text-underline-offset: 3px; }}
+.passes {{ max-width: 380px; margin-top: 0.7rem; font-size: 0.9rem; color: #2f6b3a; font-weight: 600; }}
+{site_shell.css(INK, MUTED, RULE)}
 </style>""", unsafe_allow_html=True)
 
 
@@ -54,6 +88,7 @@ def use_example():
 for k, v in EXAMPLES["Fertility clinic"].items():
     st.session_state.setdefault(k, v)
 
+st.markdown(site_shell.masthead(), unsafe_allow_html=True)
 st.title("Will this health ad pass?")
 st.markdown("<p class='sub'>Paste a Facebook or Instagram ad for a health or wellness business in Canada. You'll see "
             "what could get it rejected or break the law, and how to reword it.</p>", unsafe_allow_html=True)
@@ -71,6 +106,48 @@ if not any([ad["primary"], ad["headline"], ad["image_text"]]):
     st.markdown("<p class='note'>Add some ad text to check it.</p>", unsafe_allow_html=True)
     st.stop()
 
+def marked(text: str, field: str, findings: list) -> str:
+    """The text, HTML-escaped, with every flagged phrase underlined in its severity colour."""
+    sev = [None] * len(text)
+    low = text.lower()
+    for f in findings:
+        if f["field"] != field or not f["match"]:
+            continue
+        m, start = f["match"].lower(), 0
+        while (i := low.find(m, start)) != -1:
+            for j in range(i, i + len(m)):
+                if sev[j] != "reject":
+                    sev[j] = f["severity"]
+            start = i + len(m)
+    out, i = [], 0
+    while i < len(text):
+        j = i
+        while j < len(text) and sev[j] == sev[i]:
+            j += 1
+        chunk = html.escape(text[i:j])
+        if sev[i]:
+            word = "Must fix" if sev[i] == "reject" else "Should fix"
+            chunk = (f"<mark class='flag' style='text-decoration-color:{MARK[sev[i]]}' title='{word}'>{chunk}"
+                     f"<span class='visually-hidden'> ({word.lower()})</span></mark>")
+        out.append(chunk)
+        i = j
+    return "".join(out)
+
+
+def post(a: dict, findings: list) -> str:
+    """The ad drawn as a phone-sized feed post."""
+    img = a.get("image_text", "")
+    img_html = (f"<div class='post-img'>{marked(img, 'image_text', findings)}</div>" if img
+                else "<div class='post-img empty'>Your image</div>")
+    form = "".join(f"<div><b>Form question:</b> {marked(q, 'form_questions', findings)}</div>" for q in a.get("form_questions", []))
+    return (f"<div class='post'><div class='post-head'><span class='avatar' aria-hidden='true'>A</span>"
+            f"<div><div class='name'>Your clinic</div><div class='spons'>Sponsored</div></div></div>"
+            f"<div class='post-text'>{marked(a.get('primary', ''), 'primary', findings) or '&nbsp;'}</div>{img_html}"
+            f"<div class='post-cta'><div class='h'>{marked(a.get('headline', ''), 'headline', findings)}</div>"
+            f"<span class='btn'>Book now</span></div></div>"
+            + (f"<div class='post-form'>{form}</div>" if form else ""))
+
+
 found = check(ad)
 v = verdict(found)
 must = sum(f["severity"] == "reject" for f in found)
@@ -81,10 +158,30 @@ why = {"Reject": f"{must} issue{'s' if must != 1 else ''} break{'s' if must == 1
        "Pass": "The rules only read wording. Still check the image, the landing page and that the ad targets adults."}[v]
 st.markdown(f"<div class='verdict'><div class='big'>{big}</div><div class='why'>{why}</div></div>", unsafe_allow_html=True)
 
-for f in sorted(found, key=lambda f: f["severity"] != "reject"):
-    color, label = SEV[f["severity"]]
-    quote = f" <span class='q'>{html.escape(f['match'])}</span>" if f["match"] else ""
-    st.markdown(f"""<div class='finding'><span class='tag' style='color:{color}'>{label}: {f['category']}</span>{quote}
+left_col, right_col = st.columns([1, 1.15], gap="large")
+with left_col:
+    ex_name = st.session_state.get("example")
+    rewrite = REWRITES.get(ex_name)
+    as_example = rewrite and all(st.session_state[k] == v for k, v in EXAMPLES[ex_name].items())
+    view = st.segmented_control("Show", ["As written", "Rewritten"], default="As written", key="view",
+                                label_visibility="collapsed") if as_example else "As written"
+    if view == "Rewritten":
+        new = {**rewrite, "form_questions": [rewrite["form"]] if rewrite["form"] else []}
+        st.markdown(post(new, []), unsafe_allow_html=True)
+        st.markdown("<div class='passes'>This version passes the rules.</div>", unsafe_allow_html=True)
+    else:
+        st.markdown(post(ad, found), unsafe_allow_html=True)
+        if any(f["match"] for f in found):
+            st.markdown(f"<div class='key'><span style='text-decoration-color:{MARK['reject']}'>Red</span>: must fix. "
+                        f"<span style='text-decoration-color:{MARK['revise']}'>Amber</span>: should fix.</div>",
+                        unsafe_allow_html=True)
+with right_col:
+    if not found:
+        st.markdown("<p class='note'>Nothing flagged.</p>", unsafe_allow_html=True)
+    for f in sorted(found, key=lambda f: f["severity"] != "reject"):
+        color, label = SEV[f["severity"]]
+        quote = f" <span class='q'>{html.escape(f['match'])}</span>" if f["match"] else ""
+        st.markdown(f"""<div class='finding'><span class='tag' style='color:{color}'>{label}: {f['category']}</span>{quote}
 <div>{f['explain']} <a href="{f['source']}">Source</a></div><div class='fix'>{f['fix']}</div></div>""", unsafe_allow_html=True)
 
 MAX_REVIEWS = 5  # per visitor session, so a public app can't run up the API bill
@@ -116,5 +213,5 @@ else:
 st.markdown("<p class='note' style='margin-top:1.5rem'>Rules catch wording, not meaning. In testing they caught about half "
             "of rule breaks in ads they hadn't seen, with no false alarms, so a person should still read every ad. "
             "This is a checking aid, not legal advice.</p>", unsafe_allow_html=True)
-st.markdown("""<div class='foot'>Made by Ekene Okafor. Read the <a href="https://github.com/ekene-ok/health-ad-compliance-checker">rules, tests and code on GitHub</a>,
-or <a href="https://linkedin.com/in/cnokafor">connect on LinkedIn</a>.</div>""", unsafe_allow_html=True)
+st.markdown(site_shell.footer("health-ad-compliance-checker", "rules, tests and code on GitHub",
+                               ""), unsafe_allow_html=True)
