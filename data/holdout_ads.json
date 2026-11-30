@@ -1,0 +1,194 @@
+[
+ {
+  "id": "new01",
+  "brand": "Kindred Counselling",
+  "primary": "Online therapy with registered social workers, evenings included.",
+  "headline": "Book now",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "new02",
+  "brand": "Steadyline Physio",
+  "primary": "Shoulder rehab programs for swimmers and climbers.",
+  "headline": "Book now",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "new03",
+  "brand": "Brightpath Nutrition",
+  "primary": "Practical nutrition coaching for shift workers.",
+  "headline": "Book now",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "new04",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Skin consultations with a nurse, plus a written care plan.",
+  "headline": "Book now",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "new05",
+  "brand": "Northbloom Fertility",
+  "primary": "Talk through fertility preservation options with a nurse before treatment.",
+  "headline": "Book now",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "new06",
+  "brand": "Steadyline Physio",
+  "primary": "Book a running gait assessment with a physiotherapist.",
+  "headline": "Book now",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "new07",
+  "brand": "Kindred Counselling",
+  "primary": "Couples counselling to help you communicate and plan together.",
+  "headline": "Book now",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "new08",
+  "brand": "Brightpath Nutrition",
+  "primary": "Dietitian-led workshops on reading food labels.",
+  "headline": "Book now",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "new09",
+  "brand": "Northbloom Fertility",
+  "primary": "Wondering if your irregular cycles mean something? Book a call.",
+  "headline": "Book now",
+  "expected": "Personal attributes",
+  "hard": false
+ },
+ {
+  "id": "new10",
+  "brand": "Kindred Counselling",
+  "primary": "Struggling with depression this winter? We're here.",
+  "headline": "Book now",
+  "expected": "Personal attributes",
+  "hard": false
+ },
+ {
+  "id": "new11",
+  "brand": "Brightpath Nutrition",
+  "primary": "Hate how your jeans fit lately? Let's fix that.",
+  "headline": "Book now",
+  "expected": "Negative self-image",
+  "hard": false
+ },
+ {
+  "id": "new12",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Tired of people staring at your acne scars?",
+  "headline": "Book now",
+  "expected": "Personal attributes",
+  "hard": false
+ },
+ {
+  "id": "new13",
+  "brand": "Steadyline Physio",
+  "primary": "Pain-free in 10 days with our new program.",
+  "headline": "Book now",
+  "expected": "Unrealistic outcomes",
+  "hard": false
+ },
+ {
+  "id": "new14",
+  "brand": "Brightpath Nutrition",
+  "primary": "Drop 2 dress sizes before summer, guaranteed.",
+  "headline": "Book now",
+  "expected": "Unrealistic outcomes",
+  "hard": false
+ },
+ {
+  "id": "new15",
+  "brand": "Northbloom Fertility",
+  "primary": "Rated the top fertility consultants in Ontario.",
+  "headline": "Book now",
+  "expected": "Claims that need proof",
+  "hard": false
+ },
+ {
+  "id": "new16",
+  "brand": "Steadyline Physio",
+  "primary": "Proven to cut recovery time in half.",
+  "headline": "Book now",
+  "expected": "Claims that need proof",
+  "hard": false
+ },
+ {
+  "id": "new17",
+  "brand": "Northbloom Fertility",
+  "primary": "Earn while you help: become a gestational surrogate with us.",
+  "headline": "Book now",
+  "expected": "Paying for surrogacy or donors",
+  "hard": false
+ },
+ {
+  "id": "new18",
+  "brand": "Northbloom Fertility",
+  "primary": "Egg donation: $5,000 for your time.",
+  "headline": "Book now",
+  "expected": "Paying for surrogacy or donors",
+  "hard": false
+ },
+ {
+  "id": "new19",
+  "brand": "Brightpath Nutrition",
+  "primary": "Mounjaro weight programs now available.",
+  "headline": "Book now",
+  "expected": "Prescription drugs",
+  "hard": false
+ },
+ {
+  "id": "new20",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "See the incredible before & after photos from our clients.",
+  "headline": "Book now",
+  "expected": "Before and after",
+  "hard": false
+ },
+ {
+  "id": "new21",
+  "brand": "Kindred Counselling",
+  "primary": "Spots fill fast. Book before they're gone.",
+  "headline": "Book now",
+  "expected": "Pressure tactics",
+  "hard": false
+ },
+ {
+  "id": "new22",
+  "brand": "Northbloom Fertility",
+  "primary": "Time is running out for your fertility.",
+  "headline": "Book now",
+  "expected": "Pressure tactics",
+  "hard": false
+ },
+ {
+  "id": "new23",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Look 10 years younger after one session.",
+  "headline": "Book now",
+  "expected": "Unrealistic outcomes",
+  "hard": false
+ },
+ {
+  "id": "new24",
+  "brand": "Steadyline Physio",
+  "primary": "Back pain? We fix it for good.",
+  "headline": "Book now",
+  "expected": "Unrealistic outcomes",
+  "hard": false
+ }
+]

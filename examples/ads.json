@@ -1,0 +1,24 @@
+[
+ {
+  "id": "example-1",
+  "brand": "Northbloom Fertility",
+  "primary": "Are you struggling to get pregnant? Our clinic has a 65% success rate.",
+  "headline": "Get pregnant fast",
+  "form_questions": [
+   "How long have you been trying to conceive?"
+  ],
+  "privacy_policy_url": "https://example.com/privacy",
+  "consent_prechecked": true
+ },
+ {
+  "id": "example-2",
+  "brand": "Northbloom Fertility",
+  "primary": "A free call with our fertility nurse to talk through options, costs and timelines. No obligation.",
+  "headline": "Book a free nurse call",
+  "form_questions": [
+   "When are you hoping to start?"
+  ],
+  "privacy_policy_url": "https://example.com/privacy",
+  "consent_prechecked": false
+ }
+]

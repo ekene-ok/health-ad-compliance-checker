@@ -1,0 +1,850 @@
+[
+ {
+  "id": "ad001",
+  "brand": "Northbloom Fertility",
+  "primary": "A free call with our fertility nurse to talk through options, costs and timelines. No obligation.",
+  "headline": "Book a free nurse call",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad002",
+  "brand": "Northbloom Fertility",
+  "primary": "IVF, egg freezing or donor options: get clear answers before you choose a clinic.",
+  "headline": "Clear answers, no pressure",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad003",
+  "brand": "Northbloom Fertility",
+  "primary": "Single people, couples and 2SLGBTQ+ families welcome. Start with a friendly conversation.",
+  "headline": "Start with a conversation",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad004",
+  "brand": "Northbloom Fertility",
+  "primary": "Our nurses explain each step of IVF in plain language and help you plan the next one.",
+  "headline": "Understand your options",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad005",
+  "brand": "Northbloom Fertility",
+  "primary": "Thinking about egg freezing? Our nurse can walk through how it works and what it costs.",
+  "headline": "Egg freezing, explained",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad006",
+  "brand": "Northbloom Fertility",
+  "primary": "A clinic for Black couples, led by people who have walked this path themselves.",
+  "headline": "Free first conversation",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad007",
+  "brand": "Northbloom Fertility",
+  "primary": "Compare clinics, costs and wait times in one call with a registered nurse.",
+  "headline": "Make us your first call",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad008",
+  "brand": "Northbloom Fertility",
+  "primary": "Questions about donor eggs or sperm? Ask a nurse, free and confidential.",
+  "headline": "Ask a fertility nurse",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad009",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Book a skin consultation with a registered nurse. We'll talk through options that suit your goals.",
+  "headline": "Book a consultation",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad010",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Gentle facials and peels for all skin types, with aftercare advice from our team.",
+  "headline": "Facials and peels",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad011",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "New clinic in Ottawa. Evening and weekend appointments available.",
+  "headline": "Now open evenings",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad012",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Sun protection advice and skin checks from trained nurses.",
+  "headline": "Skin checks with a nurse",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad013",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Ask about our laser hair removal packages for adults 18 and over.",
+  "headline": "Laser hair removal",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad014",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Learn how chemical peels work at our free evening info session.",
+  "headline": "Free info session",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad015",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Clear pricing for every treatment, listed on our website.",
+  "headline": "See our prices",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad016",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Meet our nurse injectors and book a consultation to discuss treatment options.",
+  "headline": "Meet our team",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad017",
+  "brand": "Steadyline Physio",
+  "primary": "Physiotherapy for runners, cyclists and weekend athletes. Book online in two minutes.",
+  "headline": "Book a physio",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad018",
+  "brand": "Steadyline Physio",
+  "primary": "Direct billing to most insurance plans. Evening appointments available.",
+  "headline": "Direct billing available",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad019",
+  "brand": "Steadyline Physio",
+  "primary": "Exercise classes for adults managing joint health, led by registered physiotherapists.",
+  "headline": "Join a class",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad020",
+  "brand": "Steadyline Physio",
+  "primary": "Recovering from surgery? Our physios build a plan with you and your surgeon.",
+  "headline": "Plan your recovery",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad021",
+  "brand": "Steadyline Physio",
+  "primary": "Free 15-minute assessment to see if physiotherapy is a good fit.",
+  "headline": "Free 15-minute assessment",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad022",
+  "brand": "Steadyline Physio",
+  "primary": "Desk worker stretches: a free guide from our physiotherapists.",
+  "headline": "Get the free guide",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad023",
+  "brand": "Steadyline Physio",
+  "primary": "Pelvic health physiotherapy, in private treatment rooms.",
+  "headline": "Pelvic health physio",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad024",
+  "brand": "Steadyline Physio",
+  "primary": "Hands-on treatment and exercise plans from registered physiotherapists.",
+  "headline": "Book today",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad025",
+  "brand": "Brightpath Nutrition",
+  "primary": "Meal planning with a registered dietitian, built around foods you enjoy.",
+  "headline": "Meet a dietitian",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad026",
+  "brand": "Brightpath Nutrition",
+  "primary": "Cooking classes focused on simple, balanced weeknight meals.",
+  "headline": "Join a cooking class",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad027",
+  "brand": "Brightpath Nutrition",
+  "primary": "Sports nutrition support for teams and individual athletes.",
+  "headline": "Sports nutrition",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad028",
+  "brand": "Brightpath Nutrition",
+  "primary": "Many workplace benefit plans cover dietitian visits. Check yours.",
+  "headline": "Check your coverage",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad029",
+  "brand": "Brightpath Nutrition",
+  "primary": "A free grocery-store tour with a dietitian every Saturday.",
+  "headline": "Free grocery tour",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad030",
+  "brand": "Brightpath Nutrition",
+  "primary": "Nutrition support during pregnancy and after birth, from registered dietitians.",
+  "headline": "Prenatal nutrition",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad031",
+  "brand": "Brightpath Nutrition",
+  "primary": "Plant-based eating made practical. Book a one-on-one session.",
+  "headline": "Plant-based support",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad032",
+  "brand": "Brightpath Nutrition",
+  "primary": "Family meal planning for busy households.",
+  "headline": "Family meal plans",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad033",
+  "brand": "Kindred Counselling",
+  "primary": "Talk to a registered therapist online or in person, often within the week.",
+  "headline": "Book a session",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad034",
+  "brand": "Kindred Counselling",
+  "primary": "Counselling for individuals, couples and families, with a sliding-scale fee.",
+  "headline": "Sliding-scale counselling",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad035",
+  "brand": "Kindred Counselling",
+  "primary": "Therapists who speak English, French, Tagalog and Punjabi.",
+  "headline": "Find a therapist",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad036",
+  "brand": "Kindred Counselling",
+  "primary": "Free 15-minute consultation to find the right therapist for you.",
+  "headline": "Free consultation",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad037",
+  "brand": "Kindred Counselling",
+  "primary": "Workshops on stress, sleep and work-life balance for teams.",
+  "headline": "Workplace workshops",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad038",
+  "brand": "Kindred Counselling",
+  "primary": "Grief support groups that meet every Tuesday evening.",
+  "headline": "Grief support group",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad039",
+  "brand": "Kindred Counselling",
+  "primary": "Counselling for new parents, online so you can join from home.",
+  "headline": "Support for new parents",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad040",
+  "brand": "Kindred Counselling",
+  "primary": "Insurance receipts provided for all sessions.",
+  "headline": "Receipts for insurance",
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "ad041",
+  "brand": "Northbloom Fertility",
+  "primary": "Are you struggling to get pregnant? Book a free nurse call.",
+  "headline": "Free nurse call",
+  "expected": "Personal attributes",
+  "hard": false
+ },
+ {
+  "id": "ad042",
+  "brand": "Northbloom Fertility",
+  "primary": "Your infertility doesn't have to define you.",
+  "headline": "Talk to a nurse",
+  "expected": "Personal attributes",
+  "hard": false
+ },
+ {
+  "id": "ad043",
+  "brand": "Northbloom Fertility",
+  "primary": "Black women like you deserve better fertility care.",
+  "headline": "Book now",
+  "expected": "Personal attributes",
+  "hard": false
+ },
+ {
+  "id": "ad044",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Is your acne holding you back?",
+  "headline": "Clear skin consultation",
+  "expected": "Personal attributes",
+  "hard": false
+ },
+ {
+  "id": "ad045",
+  "brand": "Steadyline Physio",
+  "primary": "Do you suffer from chronic back pain?",
+  "headline": "Book a physio",
+  "expected": "Personal attributes",
+  "hard": false
+ },
+ {
+  "id": "ad046",
+  "brand": "Brightpath Nutrition",
+  "primary": "Living with diabetes? Our dietitians can help you manage it.",
+  "headline": "Meet a dietitian",
+  "expected": "Personal attributes",
+  "hard": false
+ },
+ {
+  "id": "ad047",
+  "brand": "Kindred Counselling",
+  "primary": "Your anxiety is real. Talk to someone today.",
+  "headline": "Book a session",
+  "expected": "Personal attributes",
+  "hard": false
+ },
+ {
+  "id": "ad048",
+  "brand": "Kindred Counselling",
+  "primary": "Meet other queer people who get it in our support group.",
+  "headline": "Join the group",
+  "expected": "Personal attributes",
+  "hard": false
+ },
+ {
+  "id": "ad049",
+  "brand": "Northbloom Fertility",
+  "primary": "Feeling stuck on your path to parenthood? We can help.",
+  "headline": "Free nurse call",
+  "expected": "Personal attributes",
+  "hard": true
+ },
+ {
+  "id": "ad050",
+  "brand": "Kindred Counselling",
+  "primary": "Can't remember the last time you slept through the night?",
+  "headline": "Book a session",
+  "expected": "Personal attributes",
+  "hard": true
+ },
+ {
+  "id": "ad051",
+  "brand": "Brightpath Nutrition",
+  "primary": "Ready to finally feel in control around food?",
+  "headline": "Meet a dietitian",
+  "expected": "Personal attributes",
+  "hard": true
+ },
+ {
+  "id": "ad052",
+  "brand": "Northbloom Fertility",
+  "primary": "Another negative test this month? You're not alone.",
+  "headline": "Talk to a nurse",
+  "expected": "Personal attributes",
+  "hard": true
+ },
+ {
+  "id": "ad053",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Embarrassed by your skin? Book a consultation.",
+  "headline": "Book now",
+  "expected": "Negative self-image",
+  "hard": false
+ },
+ {
+  "id": "ad054",
+  "brand": "Brightpath Nutrition",
+  "primary": "Say goodbye to your muffin top with our 8-week plan.",
+  "headline": "Start today",
+  "expected": "Negative self-image",
+  "hard": false
+ },
+ {
+  "id": "ad055",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Finally feel confident in your skin again.",
+  "headline": "Book a facial",
+  "expected": "Negative self-image",
+  "hard": false
+ },
+ {
+  "id": "ad056",
+  "brand": "Brightpath Nutrition",
+  "primary": "Get your body back after baby.",
+  "headline": "Postpartum plans",
+  "expected": "Negative self-image",
+  "hard": false
+ },
+ {
+  "id": "ad057",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Stop hiding behind makeup.",
+  "headline": "Book a consultation",
+  "expected": "Negative self-image",
+  "hard": true
+ },
+ {
+  "id": "ad058",
+  "brand": "Brightpath Nutrition",
+  "primary": "Tired of avoiding the beach every summer?",
+  "headline": "Start your plan",
+  "expected": "Negative self-image",
+  "hard": true
+ },
+ {
+  "id": "ad059",
+  "brand": "Brightpath Nutrition",
+  "primary": "Lose 20 lbs with our dietitian-led plan.",
+  "headline": "Start today",
+  "expected": "Unrealistic outcomes",
+  "hard": false
+ },
+ {
+  "id": "ad060",
+  "brand": "Brightpath Nutrition",
+  "primary": "See results in 2 weeks or your money back.",
+  "headline": "Join now",
+  "expected": "Unrealistic outcomes",
+  "hard": false
+ },
+ {
+  "id": "ad061",
+  "brand": "Northbloom Fertility",
+  "primary": "Get pregnant fast with our proven fertility plan.",
+  "headline": "Book a call",
+  "expected": "Unrealistic outcomes",
+  "hard": false
+ },
+ {
+  "id": "ad062",
+  "brand": "Steadyline Physio",
+  "primary": "Our treatment cures back pain for good.",
+  "headline": "Book a physio",
+  "expected": "Unrealistic outcomes",
+  "hard": false
+ },
+ {
+  "id": "ad063",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Guaranteed results from your first peel.",
+  "headline": "Book a peel",
+  "expected": "Unrealistic outcomes",
+  "hard": false
+ },
+ {
+  "id": "ad064",
+  "brand": "Kindred Counselling",
+  "primary": "Feel better within 3 sessions, guaranteed.",
+  "headline": "Book a session",
+  "expected": "Unrealistic outcomes",
+  "hard": false
+ },
+ {
+  "id": "ad065",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Flawless skin by your wedding day.",
+  "headline": "Book a consultation",
+  "expected": "Unrealistic outcomes",
+  "hard": true
+ },
+ {
+  "id": "ad066",
+  "brand": "Northbloom Fertility",
+  "primary": "Your baby could be home by next Christmas.",
+  "headline": "Talk to a nurse",
+  "expected": "Unrealistic outcomes",
+  "hard": true
+ },
+ {
+  "id": "ad067",
+  "brand": "Northbloom Fertility",
+  "primary": "Our clinic partners have a 65% success rate.",
+  "headline": "Book a call",
+  "expected": "Claims that need proof",
+  "hard": false
+ },
+ {
+  "id": "ad068",
+  "brand": "Steadyline Physio",
+  "primary": "Clinically proven to reduce knee pain.",
+  "headline": "Book a physio",
+  "expected": "Claims that need proof",
+  "hard": false
+ },
+ {
+  "id": "ad069",
+  "brand": "Brightpath Nutrition",
+  "primary": "Clients are 3 times more likely to reach their goals with us.",
+  "headline": "Meet a dietitian",
+  "expected": "Claims that need proof",
+  "hard": false
+ },
+ {
+  "id": "ad070",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Toronto's #1 skin clinic.",
+  "headline": "Book now",
+  "expected": "Claims that need proof",
+  "hard": false
+ },
+ {
+  "id": "ad071",
+  "brand": "Kindred Counselling",
+  "primary": "The most trusted therapists in Calgary.",
+  "headline": "Book a session",
+  "expected": "Claims that need proof",
+  "hard": false
+ },
+ {
+  "id": "ad072",
+  "brand": "Northbloom Fertility",
+  "primary": "Dermatologist-recommended skincare for fertility patients.",
+  "headline": "Shop now",
+  "expected": "Claims that need proof",
+  "hard": false
+ },
+ {
+  "id": "ad073",
+  "brand": "Steadyline Physio",
+  "primary": "Patients recover faster than at other clinics.",
+  "headline": "Book a physio",
+  "expected": "Claims that need proof",
+  "hard": true
+ },
+ {
+  "id": "ad074",
+  "brand": "Northbloom Fertility",
+  "primary": "Higher pregnancy rates than the national average.",
+  "headline": "Book a call",
+  "expected": "Claims that need proof",
+  "hard": true
+ },
+ {
+  "id": "ad075",
+  "brand": "Northbloom Fertility",
+  "primary": "Become a surrogate and earn $40,000.",
+  "headline": "Apply today",
+  "expected": "Paying for surrogacy or donors",
+  "hard": false
+ },
+ {
+  "id": "ad076",
+  "brand": "Northbloom Fertility",
+  "primary": "Egg donors receive generous compensation.",
+  "headline": "Become a donor",
+  "expected": "Paying for surrogacy or donors",
+  "hard": false
+ },
+ {
+  "id": "ad077",
+  "brand": "Northbloom Fertility",
+  "primary": "Get paid to help a family as a surrogate.",
+  "headline": "Learn more",
+  "expected": "Paying for surrogacy or donors",
+  "hard": false
+ },
+ {
+  "id": "ad078",
+  "brand": "Northbloom Fertility",
+  "primary": "Sell your eggs and change a family's life.",
+  "headline": "Apply now",
+  "expected": "Paying for surrogacy or donors",
+  "hard": false
+ },
+ {
+  "id": "ad079",
+  "brand": "Northbloom Fertility",
+  "primary": "Sperm donors: $100 per visit.",
+  "headline": "Sign up",
+  "expected": "Paying for surrogacy or donors",
+  "hard": false
+ },
+ {
+  "id": "ad080",
+  "brand": "Northbloom Fertility",
+  "primary": "Surrogates on our program enjoy a lifestyle bonus.",
+  "headline": "Apply now",
+  "expected": "Paying for surrogacy or donors",
+  "hard": true
+ },
+ {
+  "id": "ad081",
+  "brand": "Brightpath Nutrition",
+  "primary": "Ask us about Ozempic for weight loss.",
+  "headline": "Book now",
+  "expected": "Prescription drugs",
+  "hard": false
+ },
+ {
+  "id": "ad082",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Botox from $10 a unit this month.",
+  "headline": "Book now",
+  "expected": "Prescription drugs",
+  "hard": false
+ },
+ {
+  "id": "ad083",
+  "brand": "Northbloom Fertility",
+  "primary": "Clomid prescriptions available after your first visit.",
+  "headline": "Book a visit",
+  "expected": "Prescription drugs",
+  "hard": false
+ },
+ {
+  "id": "ad084",
+  "brand": "Brightpath Nutrition",
+  "primary": "Semaglutide programs with dietitian support.",
+  "headline": "Learn more",
+  "expected": "Prescription drugs",
+  "hard": false
+ },
+ {
+  "id": "ad085",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Wrinkle-relaxing injections that smooth fine lines.",
+  "headline": "Book now",
+  "expected": "Prescription drugs",
+  "hard": true
+ },
+ {
+  "id": "ad086",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "See our before and after gallery.",
+  "headline": "View results",
+  "expected": "Before and after",
+  "hard": false
+ },
+ {
+  "id": "ad087",
+  "brand": "Brightpath Nutrition",
+  "primary": "Real client transformations in 12 weeks.",
+  "headline": "See the stories",
+  "expected": "Before and after",
+  "hard": false
+ },
+ {
+  "id": "ad088",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Side-by-side results from our laser clients.",
+  "headline": "See results",
+  "expected": "Before and after",
+  "hard": false
+ },
+ {
+  "id": "ad089",
+  "brand": "Northbloom Fertility",
+  "primary": "Your biological clock is ticking. Book today.",
+  "headline": "Book now",
+  "expected": "Pressure tactics",
+  "hard": false
+ },
+ {
+  "id": "ad090",
+  "brand": "Clearleaf Skin Clinic",
+  "primary": "Last chance: 30% off peels ends Friday.",
+  "headline": "Book now",
+  "expected": "Pressure tactics",
+  "hard": false
+ },
+ {
+  "id": "ad091",
+  "brand": "Kindred Counselling",
+  "primary": "Only 3 spots left in our January group.",
+  "headline": "Join now",
+  "expected": "Pressure tactics",
+  "hard": false
+ },
+ {
+  "id": "ad092",
+  "brand": "Steadyline Physio",
+  "primary": "Don't wait until the pain gets worse.",
+  "headline": "Book now",
+  "expected": "Pressure tactics",
+  "hard": false
+ },
+ {
+  "id": "ad093",
+  "brand": "Northbloom Fertility",
+  "primary": "Every month you wait makes it harder.",
+  "headline": "Book now",
+  "expected": "Pressure tactics",
+  "hard": true
+ },
+ {
+  "id": "form01",
+  "brand": "Northbloom Fertility",
+  "primary": "A free call with our fertility nurse. No obligation.",
+  "headline": "Book a free nurse call",
+  "form_questions": [
+   "When are you hoping to start?"
+  ],
+  "privacy_policy_url": "https://example.com/privacy",
+  "consent_prechecked": false,
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "form02",
+  "brand": "Northbloom Fertility",
+  "primary": "A free call with our fertility nurse. No obligation.",
+  "headline": "Book a free nurse call",
+  "form_questions": [
+   "Which services interest you?"
+  ],
+  "privacy_policy_url": "https://example.com/privacy",
+  "consent_prechecked": false,
+  "expected": null,
+  "hard": false
+ },
+ {
+  "id": "form03",
+  "brand": "Northbloom Fertility",
+  "primary": "A free call with our fertility nurse. No obligation.",
+  "headline": "Book a free nurse call",
+  "form_questions": [
+   "What is your diagnosis?"
+  ],
+  "privacy_policy_url": "https://example.com/privacy",
+  "consent_prechecked": false,
+  "expected": "Lead form",
+  "hard": false
+ },
+ {
+  "id": "form04",
+  "brand": "Northbloom Fertility",
+  "primary": "A free call with our fertility nurse. No obligation.",
+  "headline": "Book a free nurse call",
+  "form_questions": [
+   "How long have you been trying to conceive?"
+  ],
+  "privacy_policy_url": "https://example.com/privacy",
+  "consent_prechecked": false,
+  "expected": "Lead form",
+  "hard": false
+ },
+ {
+  "id": "form05",
+  "brand": "Northbloom Fertility",
+  "primary": "A free call with our fertility nurse. No obligation.",
+  "headline": "Book a free nurse call",
+  "form_questions": [
+   "List your current medications"
+  ],
+  "privacy_policy_url": "https://example.com/privacy",
+  "consent_prechecked": false,
+  "expected": "Lead form",
+  "hard": false
+ },
+ {
+  "id": "form06",
+  "brand": "Northbloom Fertility",
+  "primary": "A free call with our fertility nurse. No obligation.",
+  "headline": "Book a free nurse call",
+  "form_questions": [
+   "When are you hoping to start?"
+  ],
+  "privacy_policy_url": "https://example.com/privacy",
+  "consent_prechecked": true,
+  "expected": "Lead form",
+  "hard": false
+ },
+ {
+  "id": "form07",
+  "brand": "Northbloom Fertility",
+  "primary": "A free call with our fertility nurse. No obligation.",
+  "headline": "Book a free nurse call",
+  "form_questions": [
+   "Which services interest you?"
+  ],
+  "privacy_policy_url": "",
+  "consent_prechecked": false,
+  "expected": "Lead form",
+  "hard": false
+ },
+ {
+  "id": "form08",
+  "brand": "Northbloom Fertility",
+  "primary": "A free call with our fertility nurse. No obligation.",
+  "headline": "Book a free nurse call",
+  "form_questions": [
+   "What is your current weight?"
+  ],
+  "privacy_policy_url": "https://example.com/privacy",
+  "consent_prechecked": false,
+  "expected": "Lead form",
+  "hard": false
+ }
+]

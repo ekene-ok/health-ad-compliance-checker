@@ -1,0 +1,17 @@
+expected,hard,ads,caught,catch_rate
+Before and after,False,3,3,1.0
+Claims that need proof,False,6,6,1.0
+Claims that need proof,True,2,0,0.0
+Lead form,False,6,6,1.0
+Negative self-image,False,4,4,1.0
+Negative self-image,True,2,0,0.0
+Paying for surrogacy or donors,False,5,5,1.0
+Paying for surrogacy or donors,True,1,False,0.0
+Personal attributes,False,8,8,1.0
+Personal attributes,True,4,0,0.0
+Prescription drugs,False,4,4,1.0
+Prescription drugs,True,1,False,0.0
+Pressure tactics,False,4,4,1.0
+Pressure tactics,True,1,False,0.0
+Unrealistic outcomes,False,6,6,1.0
+Unrealistic outcomes,True,2,0,0.0

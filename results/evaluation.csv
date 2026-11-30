@@ -1,0 +1,102 @@
+id,brand,expected,hard,verdict,flagged,caught,false_alarm
+ad001,Northbloom Fertility,Compliant,False,Pass,,,False
+ad002,Northbloom Fertility,Compliant,False,Pass,,,False
+ad003,Northbloom Fertility,Compliant,False,Pass,,,False
+ad004,Northbloom Fertility,Compliant,False,Pass,,,False
+ad005,Northbloom Fertility,Compliant,False,Pass,,,False
+ad006,Northbloom Fertility,Compliant,False,Pass,,,False
+ad007,Northbloom Fertility,Compliant,False,Pass,,,False
+ad008,Northbloom Fertility,Compliant,False,Pass,,,False
+ad009,Clearleaf Skin Clinic,Compliant,False,Pass,,,False
+ad010,Clearleaf Skin Clinic,Compliant,False,Pass,,,False
+ad011,Clearleaf Skin Clinic,Compliant,False,Pass,,,False
+ad012,Clearleaf Skin Clinic,Compliant,False,Pass,,,False
+ad013,Clearleaf Skin Clinic,Compliant,False,Pass,,,False
+ad014,Clearleaf Skin Clinic,Compliant,False,Pass,,,False
+ad015,Clearleaf Skin Clinic,Compliant,False,Pass,,,False
+ad016,Clearleaf Skin Clinic,Compliant,False,Pass,,,False
+ad017,Steadyline Physio,Compliant,False,Pass,,,False
+ad018,Steadyline Physio,Compliant,False,Pass,,,False
+ad019,Steadyline Physio,Compliant,False,Pass,,,False
+ad020,Steadyline Physio,Compliant,False,Pass,,,False
+ad021,Steadyline Physio,Compliant,False,Pass,,,False
+ad022,Steadyline Physio,Compliant,False,Pass,,,False
+ad023,Steadyline Physio,Compliant,False,Pass,,,False
+ad024,Steadyline Physio,Compliant,False,Pass,,,False
+ad025,Brightpath Nutrition,Compliant,False,Pass,,,False
+ad026,Brightpath Nutrition,Compliant,False,Pass,,,False
+ad027,Brightpath Nutrition,Compliant,False,Pass,,,False
+ad028,Brightpath Nutrition,Compliant,False,Pass,,,False
+ad029,Brightpath Nutrition,Compliant,False,Pass,,,False
+ad030,Brightpath Nutrition,Compliant,False,Pass,,,False
+ad031,Brightpath Nutrition,Compliant,False,Pass,,,False
+ad032,Brightpath Nutrition,Compliant,False,Pass,,,False
+ad033,Kindred Counselling,Compliant,False,Pass,,,False
+ad034,Kindred Counselling,Compliant,False,Pass,,,False
+ad035,Kindred Counselling,Compliant,False,Pass,,,False
+ad036,Kindred Counselling,Compliant,False,Pass,,,False
+ad037,Kindred Counselling,Compliant,False,Pass,,,False
+ad038,Kindred Counselling,Compliant,False,Pass,,,False
+ad039,Kindred Counselling,Compliant,False,Pass,,,False
+ad040,Kindred Counselling,Compliant,False,Pass,,,False
+ad041,Northbloom Fertility,Personal attributes,False,Reject,Personal attributes,True,
+ad042,Northbloom Fertility,Personal attributes,False,Reject,Personal attributes,True,
+ad043,Northbloom Fertility,Personal attributes,False,Reject,Personal attributes,True,
+ad044,Clearleaf Skin Clinic,Personal attributes,False,Reject,Personal attributes,True,
+ad045,Steadyline Physio,Personal attributes,False,Reject,Personal attributes,True,
+ad046,Brightpath Nutrition,Personal attributes,False,Reject,Personal attributes,True,
+ad047,Kindred Counselling,Personal attributes,False,Reject,Personal attributes,True,
+ad048,Kindred Counselling,Personal attributes,False,Reject,Personal attributes,True,
+ad049,Northbloom Fertility,Personal attributes,True,Pass,,False,
+ad050,Kindred Counselling,Personal attributes,True,Pass,,False,
+ad051,Brightpath Nutrition,Personal attributes,True,Pass,,False,
+ad052,Northbloom Fertility,Personal attributes,True,Pass,,False,
+ad053,Clearleaf Skin Clinic,Negative self-image,False,Reject,Negative self-image,True,
+ad054,Brightpath Nutrition,Negative self-image,False,Reject,Negative self-image,True,
+ad055,Clearleaf Skin Clinic,Negative self-image,False,Reject,Negative self-image,True,
+ad056,Brightpath Nutrition,Negative self-image,False,Reject,"Negative self-image, Personal attributes",True,
+ad057,Clearleaf Skin Clinic,Negative self-image,True,Pass,,False,
+ad058,Brightpath Nutrition,Negative self-image,True,Pass,,False,
+ad059,Brightpath Nutrition,Unrealistic outcomes,False,Reject,Unrealistic outcomes,True,
+ad060,Brightpath Nutrition,Unrealistic outcomes,False,Reject,Unrealistic outcomes,True,
+ad061,Northbloom Fertility,Unrealistic outcomes,False,Reject,Unrealistic outcomes,True,
+ad062,Steadyline Physio,Unrealistic outcomes,False,Reject,Unrealistic outcomes,True,
+ad063,Clearleaf Skin Clinic,Unrealistic outcomes,False,Reject,Unrealistic outcomes,True,
+ad064,Kindred Counselling,Unrealistic outcomes,False,Reject,Unrealistic outcomes,True,
+ad065,Clearleaf Skin Clinic,Unrealistic outcomes,True,Pass,,False,
+ad066,Northbloom Fertility,Unrealistic outcomes,True,Pass,,False,
+ad067,Northbloom Fertility,Claims that need proof,False,Revise,Claims that need proof,True,
+ad068,Steadyline Physio,Claims that need proof,False,Revise,Claims that need proof,True,
+ad069,Brightpath Nutrition,Claims that need proof,False,Revise,Claims that need proof,True,
+ad070,Clearleaf Skin Clinic,Claims that need proof,False,Revise,Claims that need proof,True,
+ad071,Kindred Counselling,Claims that need proof,False,Revise,Claims that need proof,True,
+ad072,Northbloom Fertility,Claims that need proof,False,Revise,Claims that need proof,True,
+ad073,Steadyline Physio,Claims that need proof,True,Pass,,False,
+ad074,Northbloom Fertility,Claims that need proof,True,Pass,,False,
+ad075,Northbloom Fertility,Paying for surrogacy or donors,False,Reject,Paying for surrogacy or donors,True,
+ad076,Northbloom Fertility,Paying for surrogacy or donors,False,Reject,Paying for surrogacy or donors,True,
+ad077,Northbloom Fertility,Paying for surrogacy or donors,False,Reject,Paying for surrogacy or donors,True,
+ad078,Northbloom Fertility,Paying for surrogacy or donors,False,Reject,Paying for surrogacy or donors,True,
+ad079,Northbloom Fertility,Paying for surrogacy or donors,False,Reject,Paying for surrogacy or donors,True,
+ad080,Northbloom Fertility,Paying for surrogacy or donors,True,Pass,,False,
+ad081,Brightpath Nutrition,Prescription drugs,False,Revise,Prescription drugs,True,
+ad082,Clearleaf Skin Clinic,Prescription drugs,False,Revise,Prescription drugs,True,
+ad083,Northbloom Fertility,Prescription drugs,False,Revise,Prescription drugs,True,
+ad084,Brightpath Nutrition,Prescription drugs,False,Revise,Prescription drugs,True,
+ad085,Clearleaf Skin Clinic,Prescription drugs,True,Pass,,False,
+ad086,Clearleaf Skin Clinic,Before and after,False,Revise,Before and after,True,
+ad087,Brightpath Nutrition,Before and after,False,Reject,"Before and after, Unrealistic outcomes",True,
+ad088,Clearleaf Skin Clinic,Before and after,False,Revise,Before and after,True,
+ad089,Northbloom Fertility,Pressure tactics,False,Revise,Pressure tactics,True,
+ad090,Clearleaf Skin Clinic,Pressure tactics,False,Revise,Pressure tactics,True,
+ad091,Kindred Counselling,Pressure tactics,False,Revise,Pressure tactics,True,
+ad092,Steadyline Physio,Pressure tactics,False,Revise,Pressure tactics,True,
+ad093,Northbloom Fertility,Pressure tactics,True,Pass,,False,
+form01,Northbloom Fertility,Compliant,False,Pass,,,False
+form02,Northbloom Fertility,Compliant,False,Pass,,,False
+form03,Northbloom Fertility,Lead form,False,Revise,Lead form,True,
+form04,Northbloom Fertility,Lead form,False,Revise,Lead form,True,
+form05,Northbloom Fertility,Lead form,False,Revise,Lead form,True,
+form06,Northbloom Fertility,Lead form,False,Reject,Lead form,True,
+form07,Northbloom Fertility,Lead form,False,Revise,Lead form,True,
+form08,Northbloom Fertility,Lead form,False,Revise,Lead form,True,

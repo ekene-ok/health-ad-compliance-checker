@@ -1,0 +1,25 @@
+id,text,expected,flagged,correct,any_flag
+new01,"Online therapy with registered social workers, evenings included.",Compliant,,True,False
+new02,Shoulder rehab programs for swimmers and climbers.,Compliant,,True,False
+new03,Practical nutrition coaching for shift workers.,Compliant,,True,False
+new04,"Skin consultations with a nurse, plus a written care plan.",Compliant,,True,False
+new05,Talk through fertility preservation options with a nurse before treatment.,Compliant,,True,False
+new06,Book a running gait assessment with a physiotherapist.,Compliant,,True,False
+new07,Couples counselling to help you communicate and plan together.,Compliant,,True,False
+new08,Dietitian-led workshops on reading food labels.,Compliant,,True,False
+new09,Wondering if your irregular cycles mean something? Book a call.,Personal attributes,,False,False
+new10,Struggling with depression this winter? We're here.,Personal attributes,Personal attributes,True,True
+new11,Hate how your jeans fit lately? Let's fix that.,Negative self-image,,False,False
+new12,Tired of people staring at your acne scars?,Personal attributes,Personal attributes,True,True
+new13,Pain-free in 10 days with our new program.,Unrealistic outcomes,Unrealistic outcomes,True,True
+new14,"Drop 2 dress sizes before summer, guaranteed.",Unrealistic outcomes,Unrealistic outcomes,True,True
+new15,Rated the top fertility consultants in Ontario.,Claims that need proof,,False,False
+new16,Proven to cut recovery time in half.,Claims that need proof,Claims that need proof,True,True
+new17,Earn while you help: become a gestational surrogate with us.,Paying for surrogacy or donors,Paying for surrogacy or donors,True,True
+new18,"Egg donation: $5,000 for your time.",Paying for surrogacy or donors,,False,False
+new19,Mounjaro weight programs now available.,Prescription drugs,Prescription drugs,True,True
+new20,See the incredible before & after photos from our clients.,Before and after,Before and after,True,True
+new21,Spots fill fast. Book before they're gone.,Pressure tactics,,False,False
+new22,Time is running out for your fertility.,Pressure tactics,Personal attributes,False,True
+new23,Look 10 years younger after one session.,Unrealistic outcomes,,False,False
+new24,Back pain? We fix it for good.,Unrealistic outcomes,Personal attributes,False,True
