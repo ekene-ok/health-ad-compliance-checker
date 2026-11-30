@@ -70,7 +70,7 @@ Misses on the held-out set included "Hate how your jeans fit lately?", "Rated th
 
 ### The optional AI reviewer agent
 
-`adcheck/reviewer.py` sends the ad and the rule findings to Claude (model set by `ADCHECK_MODEL`) and asks for implied meaning the rules miss. Guardrails: it can add concerns but can't clear a rule finding, and any concern quoting words that aren't in the ad is dropped. It runs only with the `anthropic` package and an `ANTHROPIC_API_KEY`. **It was not evaluated here**; the numbers above are the rules alone. The natural next test is the same held-out set with the reviewer on.
+`adcheck/reviewer.py` sends the ad and the rule findings to Claude (model set by `ADCHECK_MODEL`) and asks for implied meaning the rules miss. Guardrails: it can add concerns but can't clear a rule finding, and any concern quoting words that aren't in the ad is dropped. It runs only with the `anthropic` package and an `ANTHROPIC_API_KEY`. In the hosted app, the key goes in the app's Secrets; the app then says "AI reviewer: on" under the results and allows five reviews per visit, so a public link can't run up the bill. **It was not evaluated here**; the numbers above are the rules alone. The natural next test is the same held-out set with the reviewer on.
 
 `skill/SKILL.md` packages the same workflow as an agent skill: run the checker, read the ad for meaning, report a verdict with rewrites, and never invent facts.
 

@@ -2,5 +2,4 @@ pandas
 matplotlib
 streamlit>=1.40
 pytest
-# optional, for the AI reviewer:
-# anthropic
+anthropic

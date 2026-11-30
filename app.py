@@ -87,12 +87,31 @@ for f in sorted(found, key=lambda f: f["severity"] != "reject"):
     st.markdown(f"""<div class='finding'><span class='tag' style='color:{color}'>{label}: {f['category']}</span>{quote}
 <div>{f['explain']} <a href="{f['source']}">Source</a></div><div class='fix'>{f['fix']}</div></div>""", unsafe_allow_html=True)
 
-if reviewer.available() and st.button("Ask the AI reviewer for a second look"):
-    with st.spinner("Reviewing"):
-        r = reviewer.review(ad, found)
-    for c in r["concerns"]:
-        st.markdown(f"<div class='finding'><span class='tag' style='color:{HL}'>AI reviewer</span> <span class='q'>{html.escape(c['quote'])}</span>"
-                    f"<div>{html.escape(c['why'])}</div><div class='fix'>{html.escape(c['fix'])}</div></div>", unsafe_allow_html=True)
+MAX_REVIEWS = 5  # per visitor session, so a public app can't run up the API bill
+st.session_state.setdefault("reviews_used", 0)
+left = MAX_REVIEWS - st.session_state.reviews_used
+if not reviewer.available():
+    st.markdown("<p class='note' style='margin-top:1.2rem'>AI reviewer: off. These results come from the rules only.</p>",
+                unsafe_allow_html=True)
+elif left <= 0:
+    st.markdown("<p class='note' style='margin-top:1.2rem'>AI reviewer: on, but you've used all your reviews for this visit.</p>",
+                unsafe_allow_html=True)
+else:
+    st.markdown(f"<p class='note' style='margin-top:1.2rem'>AI reviewer: on. It reads for meaning the rules miss "
+                f"({left} review{'s' if left != 1 else ''} left this visit).</p>", unsafe_allow_html=True)
+    if st.button("Ask the AI reviewer for a second look"):
+        st.session_state.reviews_used += 1
+        try:
+            with st.spinner("Reviewing"):
+                r = reviewer.review(ad, found)
+        except Exception:
+            st.markdown("<p class='note'>The AI reviewer couldn't be reached. Try again in a minute.</p>", unsafe_allow_html=True)
+            r = None
+        if r is not None and not r["concerns"]:
+            st.markdown("<p class='note'>The AI reviewer found nothing beyond the rules above.</p>", unsafe_allow_html=True)
+        for c in (r or {}).get("concerns", []):
+            st.markdown(f"<div class='finding'><span class='tag' style='color:{HL}'>AI reviewer</span> <span class='q'>{html.escape(c['quote'])}</span>"
+                        f"<div>{html.escape(c['why'])}</div><div class='fix'>{html.escape(c['fix'])}</div></div>", unsafe_allow_html=True)
 
 st.markdown("<p class='note' style='margin-top:1.5rem'>Rules catch wording, not meaning. In testing they caught about half "
             "of rule breaks in ads they hadn't seen, with no false alarms, so a person should still read every ad. "
