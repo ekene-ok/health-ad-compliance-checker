@@ -13,7 +13,10 @@ Clinics, physios, dietitians and counsellors in Canada face strict rules when th
 - **It misses meaning:** on 16 new ads written after the rules were done, it caught 8. Ads that break a rule without the usual words were missed every time (0 of 13). "Feeling stuck on your path to parenthood?" still implies infertility
 - **So it speeds a person up:** it clears the obvious problems in seconds, so the reviewer can focus on tone and meaning
 
-![The rules catch half of new rule breaks](images/01_what_the_rules_catch.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/01_what_the_rules_catch_dark.png">
+  <img alt="The rules catch half of new rule breaks" src="images/01_what_the_rules_catch.png">
+</picture>
 
 **How to read it:** each bar is the share of rule-breaking ads the checker flagged. Grey is the set it was built for. Purple is the honest test: new ads it had never seen.
 

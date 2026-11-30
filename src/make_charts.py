@@ -23,6 +23,7 @@ def main():
              f"Share of made-up ads with a rule break that the rules flagged. No false alarms on {s.compliant_ads + h.compliant} compliant ads")
     b.hbar(ax, labels, vals, {1}, lambda v: f"{v:.0%}", COLOR, xmax=1.0, sublabels=subs)
     b.credit(fig, "made-up ads for five fictional health and wellness brands")
+    b.note_after(ax, "0%", "a person has to catch these")
     b.save(fig, IMG / "01_what_the_rules_catch.png")
 
 
