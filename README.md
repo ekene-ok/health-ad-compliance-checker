@@ -2,7 +2,7 @@
 
 **In one line:** this checker flags health ad wording that gets ads rejected. It caught half of the rule breaks in new ads, with no false alarms.
 
-Try it: [paste an ad into the live checker](https://ekene-health-ad-check.streamlit.app/)
+Try it: [paste an ad into the live checker](https://health-ad-compliance-checker.streamlit.app/)
 
 Clinics, physios, dietitians and counsellors in Canada face strict rules when they advertise on Facebook and Instagram. An ad can't suggest it knows the viewer has a condition. It can't promise results, make claims it can't prove, or offer to pay surrogates. This tool reads the ad text and sign-up form, says what is wrong, explains the rule and suggests a rewrite. I tested it on 125 made-up ads for five fictional brands.
 
